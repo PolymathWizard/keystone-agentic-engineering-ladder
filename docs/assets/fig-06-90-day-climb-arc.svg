@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="'IBM Plex Mono', ui-monospace, monospace">
+  <rect width="900" height="340" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="18" fill="#1C1C2E" font-weight="700" letter-spacing="2">THE 90-DAY CLIMB ARC</text>
+  <text x="40" y="64" font-size="11" fill="#555">Twelve weeks, one rung. Every week ships an artifact, decision, or named deliverable.</text>
+  <line x1="40" y1="78" x2="860" y2="78" stroke="#1C1C2E" stroke-width="1"/>
+
+  <g stroke="#1C1C2E" stroke-width="1" fill="#FFFFFF">
+    <rect x="60"  y="110" width="220" height="150"/>
+    <rect x="340" y="110" width="220" height="150"/>
+    <rect x="620" y="110" width="220" height="150"/>
+  </g>
+  <rect x="60"  y="110" width="220" height="8" fill="#2E7D32"/>
+  <rect x="340" y="110" width="220" height="8" fill="#1B4FD8"/>
+  <rect x="620" y="110" width="220" height="8" fill="#A85B2E"/>
+
+  <g font-size="10" fill="#555" letter-spacing="1">
+    <text x="76" y="140">DAYS 1–30</text>
+    <text x="356" y="140">DAYS 31–60</text>
+    <text x="636" y="140">DAYS 61–90</text>
+  </g>
+  <g font-size="12" fill="#1C1C2E" font-weight="700">
+    <text x="76" y="160">VOCABULARY + BASELINE</text>
+    <text x="356" y="160">BUILD THE NEXT RUNG</text>
+    <text x="636" y="160">PROVE + INSTITUTIONALIZE</text>
+  </g>
+  <g font-size="9.5" fill="#333">
+    <text x="76" y="184"><tspan fill="#1B4FD8">▸</tspan> locate level</text>
+    <text x="76" y="202"><tspan fill="#1B4FD8">▸</tspan> drill gap terms</text>
+    <text x="76" y="220"><tspan fill="#1B4FD8">▸</tspan> read primaries</text>
+    <text x="76" y="238"><tspan fill="#1B4FD8">▸</tspan> ship baseline artifact</text>
+    <text x="356" y="184"><tspan fill="#1B4FD8">▸</tspan> build minimal</text>
+    <text x="356" y="202"><tspan fill="#1B4FD8">▸</tspan> break on purpose</text>
+    <text x="356" y="220"><tspan fill="#1B4FD8">▸</tspan> rebuild from the failure log</text>
+    <text x="636" y="184"><tspan fill="#1B4FD8">▸</tspan> stress test</text>
+    <text x="636" y="202"><tspan fill="#1B4FD8">▸</tspan> build note</text>
+    <text x="636" y="220"><tspan fill="#1B4FD8">▸</tspan> ship the artifact</text>
+    <text x="636" y="238"><tspan fill="#1B4FD8">▸</tspan> present it once</text>
+  </g>
+
+  <g stroke="#1B4FD8" stroke-width="1.5">
+    <line x1="285" y1="185" x2="332" y2="185"/>
+    <line x1="565" y1="185" x2="612" y2="185"/>
+  </g>
+  <g fill="#1B4FD8">
+    <polygon points="336,185 326,180 326,190"/>
+    <polygon points="616,185 606,180 606,190"/>
+  </g>
+
+  <line x1="40" y1="288" x2="860" y2="288" stroke="#1C1C2E" stroke-width="1"/>
+  <text x="40" y="312" font-size="9.5" fill="#555" letter-spacing="1">CADENCE: 3–5 FOCUSED HOURS / WEEK · CLIMB EXACTLY ONE RUNG, THEN RE-RUN THE LOCATOR</text>
+</svg>

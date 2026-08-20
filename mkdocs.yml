@@ -1,0 +1,94 @@
+site_name: The Agentic Engineering Ladder
+site_description: >-
+  KEYSTONE Field Guide Vol. 06. Six levels and sixty terms for builders moving
+  from AI-curious to ecosystem architect. Evidence-tagged, currency-graded.
+site_author: Barry Hurd Intelligence Lab
+site_url: https://polymathwizard.github.io/keystone-agentic-engineering-ladder/
+repo_url: https://github.com/PolymathWizard/keystone-agentic-engineering-ladder
+repo_name: PolymathWizard/keystone-agentic-engineering-ladder
+edit_uri: edit/main/source/
+
+copyright: >-
+  © 2026 Barry Hurd Intelligence Lab · Content CC BY 4.0 · Code MIT ·
+  Human-Directed. AI-Enabled. Commercially Tested.
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: IBM Plex Sans
+    code: IBM Plex Mono
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.highlight
+
+plugins:
+  - search
+  - git-revision-date-localized:
+      enable_creation_date: false
+
+nav:
+  - Home: index.md
+  - Introduction: introduction.md
+  - The Cheat Sheet: cheat-sheet.md
+  - "Part I · The Divide":
+      - "Ch 1 · Professionalization": part-1/01-professionalization.md
+      - "Ch 2 · The Spectrum": part-1/02-the-spectrum.md
+      - "Ch 3 · Self-Locate": part-1/03-self-locate.md
+  - "The Six Levels":
+      - "Level 1 · Operator": levels/level-1-operator.md
+      - "Level 2 · Prompt-Literate Practitioner": levels/level-2-prompt-literate-practitioner.md
+      - "Level 3 · Agent Builder": levels/level-3-agent-builder.md
+      - "Level 4 · Orchestrator": levels/level-4-orchestrator.md
+      - "Level 5 · Governed Production Engineer": levels/level-5-governed-production-engineer.md
+      - "Level 6 · Ecosystem Architect": levels/level-6-ecosystem-architect.md
+  - "The Climb":
+      - "The 90-Day Climb Plan": climb/90-day-plan.md
+      - "Stress-Testing Your Level": climb/stress-test.md
+      - "Portfolio: Proof Artifacts": climb/portfolio.md
+  - "The AI Prompt Library": prompts/index.md
+  - "The Part of Tens":
+      - "Ten Common Mistakes": tens/mistakes.md
+      - "Ten Questions Before Shipping": tens/ship-questions.md
+      - "Ten Resources": tens/resources.md
+  - Reference:
+      - "Currency Flags": reference/currency-flags.md
+      - Glossary: reference/glossary.md
+      - "Evidence Tiers": reference/evidence-tiers.md
+      - FAQ: reference/faq.md
+  - About:
+      - "Where to Next": about/engage.md
+      - "About BHIL": about/bhil.md
